@@ -1,5 +1,10 @@
 # StudyWise AI
 
+![Next.js](https://img.shields.io/badge/Next.js-black?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![RAG](https://img.shields.io/badge/AI-RAG-8A2BE2)
+![License](https://img.shields.io/badge/license-unspecified-lightgrey)
+
 StudyWise AI is an AI-powered study assistant that turns uploaded learning materials into citation-backed answers, quizzes, flashcards, and weak-topic recommendations using Retrieval-Augmented Generation.
 
 ## Project Overview
@@ -475,3 +480,7 @@ StudyWise AI should feel clean, structured, academic, and reliable. The UI shoul
 
 ## Final MVP Definition
 The MVP is complete when a user can register, log in, upload a PDF, process it into chunks and embeddings, ask citation-backed questions, generate and complete quizzes, and see weak topics update from quiz results.
+
+## License
+
+No license specified.
