@@ -3,7 +3,6 @@
 ![Next.js](https://img.shields.io/badge/Next.js-black?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![RAG](https://img.shields.io/badge/AI-RAG-8A2BE2)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
 
 StudyWise AI is an AI-powered study assistant that turns uploaded learning materials into citation-backed answers, quizzes, flashcards, and weak-topic recommendations using Retrieval-Augmented Generation (RAG). It targets university students, self-learners, bootcamp students, and researchers who need to study their own documents with grounded, source-referenced answers.
 
@@ -92,8 +91,4 @@ docker-compose.yml
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-No license specified.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching, commit and pull request workflow.
